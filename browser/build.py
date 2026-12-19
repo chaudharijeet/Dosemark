@@ -103,7 +103,11 @@ html=f"""<!DOCTYPE html>
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#ffffff">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; script-src 'sha256-{sha}' blob: 'wasm-unsafe-eval'; style-src 'unsafe-inline'; font-src data:; connect-src 'self' blob: data:; worker-src blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
-<title>Dosemark · My medicines</title>
+<title>Dosemark · Classroom demo</title>
+<meta name="description" content="Two packets of the same medicine. Which batch was recalled? Try a fictional recall, scan a sample label and find the hand-drawn mark.">
+<meta property="og:title" content="Dosemark · Which packet was recalled?">
+<meta property="og:description" content="Try a fictional medicine recall in your browser. Compare two batches, scan a sample label and find the right packet. No sign-in required.">
+<meta property="og:type" content="website">
 <link rel="icon" href="{art['logo.svg']}">
 <style>{css}</style>
 </head>

@@ -42,6 +42,7 @@ async function exercise() {
             const pick = s => p.locator(s);
             await pick('.hero').waitFor();
             assert.match(await pick('.hero').innerText(),/NV-2841/);
+            assert.match(await pick('.hero').innerText(),/simulated recall/i);
             assert.equal(await pick('[data-item]:visible').count(),6);
             await pick('footer [data-open=about]').click();
             assert.match(await pick('#about').innerText(),/PHP 8\.4\.29 with SQLite/);
